@@ -7,6 +7,48 @@
     --aksent1: #22D3EE;     /*Knapper, lenker, logo*/
     --aksent2: #A78BFA;     /*Detaljer, hovern*/
     --suksess: #34D399;     /*Status, «åpen for jobb»*/
+    --on-accent: #0B1117;  /* текст на cyan-кнопке */
+    --knob:      #22D3EE;
+    --track:     #30363D;
+}
+
+[data-theme="light"] {
+    --bakgrunn:  #F6F8FA;
+    --flate:   #FFFFFF;
+    --kantlinje:    #D0D7DE;
+    --tekst:      #1F2328;
+    --dempet:     #656D76;
+    --aksent1:    #0891B2;  /* темнее cyan, иначе плохой контраст на светлом */
+    --aksent2:  #7C3AED;
+    --suksess:   #059669;
+    --on-accent: #FFFFFF;
+    --knob:      #FFFFFF;
+    --track:     #0891B2;
+}
+
+.toggle {
+    width: 70px; height: 36px;
+    background: var(--track);
+    border: 1px solid var(--kantlinje);
+    border-radius: 36px;
+    position: relative;
+    cursor: pointer;
+    transition: background .4s;
+}
+
+.toggle::after {
+    content: "";
+    position: absolute;
+    top: 3px; left: 3px;
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: var(--knob);
+    box-shadow: 0 2px 6px rgba(0,0,0,.35);
+    transition: transform .4s cubic-bezier(.68,-0.3,.27,1.3), background .4s;
+}
+
+[data-theme="light"] .toggle::after {
+    transform: translateX(34px);
 }
 
 html {
@@ -1178,6 +1220,7 @@ footer {
         position: relative;
         margin: 0;
         margin-left: auto;
+        margin-right: 10px;
         font-size: 16px;
         color: var(--aksent1);
         cursor: pointer;
