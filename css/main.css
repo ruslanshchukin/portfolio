@@ -18,7 +18,7 @@
     --kantlinje:    #D0D7DE;
     --tekst:      #1F2328;
     --dempet:     #656D76;
-    --aksent1:    #0891B2;  /* темнее cyan, иначе плохой контраст на светлом */
+    --aksent1:    #0891B2;  /* темнее cyan, иначе плохой контраст на светлом/ mørkeblå, ellers dårlig kontrast i lyse områder.*/
     --aksent2:  #7C3AED;
     --suksess:   #059669;
     --on-accent: #FFFFFF;
